@@ -35,9 +35,10 @@ Ce qui reste, et reste entier :
 
 - **Tutoiement**, partout dans l’app et dans Mes Chantiers. Jamais « vous », jamais « l’utilisateur ».
 - **Qui parle.** « Murmur » ou « nous ». Jamais « Florian », jamais « je ».
-- **Vocabulaire.** « chantier » (un), « travaux » (des), « fournitures », « liste de courses », « étape », « outil ». Jamais « ouvrage », « un travail », « projet » pour un chantier seul, ni un mot du code (« lot », « variante », « conditionnement », « session »).
-- **Bouton.** Un verbe à l’infinitif qui dit ce qui se passe, deux ou trois mots : « Enregistrer », « Ajouter un outil », « Voir la liste ». Jamais « OK », « Valider » seul, « C’est parti », « Découvrir ». Le refus se dit sans culpabiliser : « Plus tard », « Annuler ».
-- **Titre d’écran ou de feuille.** Un groupe nominal ou une question courte, sans point : « Quels travaux ? », « Enregistrer ton chantier ».
+- **Vocabulaire.** « chantier » (un) et « chantiers » pour en compter plusieurs (« 112 chantiers », « Voir les 7 chantiers », « Tous les chantiers ») ; « travaux » seulement pour en parler en général (« faire ses travaux »). « Matériaux à acheter » (jamais « fournitures »), « Outils et protections » (jamais « outillage et sécurité »), « liste de courses », « étape », « outil », « À acheter » et « Déjà acheté ». Un projet regroupe librement des chantiers (une pièce, un étage, la maison) : ne jamais le définir comme une pièce. Jamais « ouvrage », « un travail », « projet » pour un chantier seul, ni un mot du code (« lot », « variante », « conditionnement », « session », « consommables »).
+- **Quantités et durées.** La forme du magasin : « 1 seau de 7 kg, pour 4,8 kg marge comprise », jamais « × » ; « m » pour le mètre linéaire, jamais « ml » ; une fourchette en « 40 à 60 € », le sigle une fois ; « 45 min, puis le séchage » ; la difficulté en « Facile », « Moyen », « Difficile ».
+- **Bouton.** Un verbe à l’infinitif qui dit ce qui se passe, deux ou trois mots : « Enregistrer », « Ajouter un outil », « Voir la liste ». Jamais « OK », « Valider » seul, « C’est parti », « Découvrir ». Le refus se dit sans culpabiliser : « Plus tard », « Annuler » (jamais « Garder » ni « Passer » dans une confirmation).
+- **Titre d’écran ou de feuille.** Un groupe nominal ou une question courte, sans point : « Quel chantier ? », « Enregistrer ton chantier ».
 - **Statut.** Un mot fixe, toujours le même : « À démarrer », « En cours », « Terminé ».
 - **Casse de phrase**, jamais de majuscule à chaque mot. Les capitales espacées sont un style d’étiquette de section, pas une saisie : écrire « Obligatoires », le style fait le reste.
 - **Mot courant.** Celui qu’on dit au comptoir du magasin, pas celui de la fiche technique ni de l’équipe.
