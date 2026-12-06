@@ -55,8 +55,9 @@ Le bouton **Update** de la page du marketplace récupère les dernières version
 doit contenir, l'écriture parlée qui sonne humain (phrases entières, avis nuancé, mot courant), la
 typographie française, les calques de l'anglais, les tics d'IA et les structures qui trahissent
 une génération automatique, la relecture en passes, les accords et le registre tu/vous. Le
-`SKILL.md` se lit avant d'écrire ; le détail des calques, des tics et des mots simples est dans
-`references/`, les contrôles dans `scripts/controles.sh`.
+`SKILL.md` se lit avant d'écrire ; le détail des calques, des tics et des mots simples, et le
+référentiel sourcé des 89 signes d’IA de l’écriture, est dans `references/`, les contrôles dans
+`scripts/controles.sh`.
 
 `copywriting` et `copy-editing` traitent l'écriture et la relecture de copy marketing.
 
