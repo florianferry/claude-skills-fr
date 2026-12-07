@@ -26,7 +26,8 @@ professionnel, pas un rendu « traduit » ni « généré ».
 | Tu fais | Tu lis |
 |---|---|
 | Écrire | ce fichier en entier, avant la première phrase |
-| Relire, réécrire, auditer | ce fichier, puis `references/calques.md` et `references/tics-ia.md` pendant les passes du § 6 bis |
+| Relire, réécrire, auditer | ce fichier, puis `references/calques.md`, `references/tics-ia.md` et `references/signes-ia-ecriture.md` pendant les passes du § 6 bis |
+| Savoir si un texte « sonne IA », et pourquoi | § 5 quinquies, puis `references/signes-ia-ecriture.md` (89 signes sourcés, faux amis, limites) |
 | Remplacer un mot lourd ou administratif | `references/mots-simples.md` |
 | Lancer les contrôles mécaniques | `scripts/controles.sh <fichier>` (§ 7), sauf si le projet a les siens |
 
@@ -65,8 +66,12 @@ vérifier. S'il sait seulement que « c'est important », le texte a échoué.
 donner le terme exact une fois, en gras, et le réutiliser nu ensuite. Jamais un acronyme supposé
 connu.
 
-**Ouvrir sur une scène, pas sur une catégorie.** « Le devis arrive à 4 200 € pour une pièce de
-9 m² » ouvre ; « La rénovation est un sujet complexe » n'ouvre rien.
+**Ouvrir par la réponse, pas sur une catégorie.** « Une cloison qui vibre quand on claque la
+porte a presque toujours des montants trop faibles pour sa hauteur » ouvre ; « La rénovation est un
+sujet complexe » n’ouvre rien. Une scène seulement si elle vient d’un vrai chantier, d’un relevé ou
+de l’auteur : une scène inventée au présent, avec un détail trop précis pour être vrai, est une
+fausse confidence (`references/signes-ia-ecriture.md`, E71 et E75), et la même ouverture reprise
+d’un texte à l’autre devient un moule.
 
 **La réserve écrite en clair.** Ce qu'on ne sait pas, la limite du conseil : en pleine phrase, pas
 en note. Un chiffre non sourcé porte sa réserve dans le corps (« c'est un ordre de grandeur, pas une
@@ -254,7 +259,7 @@ Liste complète et exemples : `references/tics-ia.md` § 5.
 
 Certaines structures passent sur une page et ne se voient qu'en série : c'est leur retour d'un
 texte à l'autre qui signe la génération automatique. Elles naissent quand une bonne règle
-(ouvrir sur une scène, un fait par section, un encart par texte) s'applique mécaniquement à toute
+(ouvrir par la réponse, un fait par section, un encart par texte) s'applique mécaniquement à toute
 une série. Chaque motif a un quota par texte (contraste binaire : 1, jamais en première phrase,
 en intertitre ni en fin de section ; superlatif d'exclusivité, omniscience, maxime de chute,
 intertitre en apposition, chiffre à effet sans source : 0 ; nombre annoncé, balance avant-après,
@@ -297,6 +302,48 @@ texte s'en passe. Les guides anglais comptent aussi parmi les signes d'IA les gu
 et le tiret cadratin : en français, guillemets et apostrophes courbes sont obligatoires (§ 3), et
 le tiret cadratin est proscrit pour des raisons de typographie.
 
+## 5 quinquies. Signes d’IA à ne jamais reproduire
+
+Les douze signes que le référentiel sourcé (`references/signes-ia-ecriture.md`, signes E1 à E89)
+place en tête. Chacun se remplace par ce qui manque, jamais par une autre formule.
+
+| Signe | À la place |
+|---|---|
+| Aucun détail concret (E73) : la phrase vaudrait pour n’importe quel sujet | un chiffre, un lieu, un geste, un matériau : « prenez une plaque hydrofuge, la standard gonfle à l’humidité » |
+| « Ce n’est pas X, c’est Y », « Non seulement X, mais aussi Y » (E31) | écrire Y directement ; le contraste ne reste que pour corriger un fait vérifiable |
+| L’ouverture d’époque (E21) : « À l’heure où », « Dans un monde en constante évolution » | commencer par la phrase suivante, ou par un fait |
+| « Il est important de noter que » (E22) | dire le point : « Le béton cellulaire craint l’eau. » |
+| Connecteurs en série (E23) : « De plus », « Par ailleurs », « En outre » en tête de chaque phrase | les retirer, ou un lien qui fait tourner l’idée : « or », « sauf que », « par contre » |
+| Adjectifs d’importance (E1) : « crucial », « essentiel », « primordial » | montrer pourquoi ça compte : « sur un mur poussiéreux, la peinture accroche mal et cloque » |
+| Queue de phrase en « -ant » qui commente (E32) : « …, témoignant de l’essor de » | arrêter la phrase sur le fait |
+| Conclusion qui résume (E24) : « En somme », « Vous l’aurez compris » | finir sur l’action à mener |
+| Rythme métronome (E57) : phrases et paragraphes tous de la même longueur | une phrase longue quand l’idée l’est, courte quand elle tranche |
+| Ton neutre, aucun avis (E64) : « chaque solution a ses avantages et ses inconvénients » | trancher, avec sa condition : « dans une maison d’avant 1948, évitez les plaques collées » |
+| Autorité vague (E74) : « les experts recommandent », sans nom ni lien | nommer la source (DTU, ADEME, notice du fabricant), ou retirer |
+| Chiffres, références et témoignages inventés (E75) | vérifier à la source d’origine, ou retirer ; un trou se signale, il ne se comble pas |
+
+**C’est l’accumulation qui trahit.** Aucun signe pris seul ne prouve rien : les lecteurs
+reconnaissent un texte généré à peine mieux qu’au hasard. Ce qui alerte, c’est la répétition :
+plusieurs signes de familles différentes dans un même passage, et les mêmes d’un texte à l’autre.
+Le but n’est pas zéro tic, mais le niveau d’un bon rédacteur du même genre de texte. Bannir une
+liste de mots déplace le tic ; remettre un fait, un avis et la voix de quelqu’un qui connaît le
+sujet le supprime.
+
+**Les faux amis, à garder.** Des listes anglaises les comptent parmi les signes ; en français, ce
+n’en sont pas :
+
+- les guillemets « », l’apostrophe courbe et les espaces insécables : c’est la norme (§ 3) ;
+- une grammaire soignée, un registre soutenu : un rédacteur professionnel écrit aussi proprement ;
+- la liste de trois quand il y a trois choses, le contraste qui corrige un fait, le deux-points
+  d’annonce : le signe est l’automatisme, pas l’usage ;
+- un connecteur isolé, un « N’hésitez pas à » isolé : seule la série compte ;
+- les titres en question et les listes d’une fiche pratique.
+
+Le tiret cadratin ne prouve pas une IA ; il reste proscrit pour des raisons de typographie (§ 3).
+
+**En relecture**, garder `references/signes-ia-ecriture.md` ouvert pendant la passe de voix
+(§ 6 bis, passe 3) : chaque signe y a un exemple, une réécriture, sa fiabilité et ses sources.
+
 ## 6. Ce que le texte livré tient
 
 1. **Chaque section porte un fait vérifiable** (§ 1), et aucun fait n'est plaqué.
@@ -309,7 +356,7 @@ le tiret cadratin est proscrit pour des raisons de typographie.
 7. La typographie suit le § 3.
 8. Le registre tu/vous est homogène.
 9. Aucune formule du § 2, aucune structure du § 5, aucun motif du § 5 bis ou 5 ter au-delà de son
-   quota, aucune phrase reprise d'un texte voisin.
+   quota, aucune phrase reprise d'un texte voisin, aucun signe du § 5 quinquies.
 10. La réécriture n'a rien abîmé (§ 5 quater) : ni fait perdu, ni texte compressé, ni synonymes en
     rotation.
 11. La relecture en passes du § 6 bis a été faite, et son compte rendu existe.

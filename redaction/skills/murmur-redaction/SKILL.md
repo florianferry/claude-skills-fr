@@ -30,7 +30,7 @@ Le caractère em dash (`—`) est **totalement proscrit** dans tout texte produi
 |---|---|
 | Incise encadrée de deux tirets cadratins | virgules : `X, Y, Z` |
 | Tiret cadratin qui enchaîne deux phrases | point, ou deux-points si la seconde explique la première |
-| Tiret cadratin entre un titre et un sous-titre d'interface | middot espacé ` · ` |
+| Tiret cadratin entre un titre et un sous-titre d'interface, ou entre deux informations d’une même ligne | la précision en gris à côté du nom, une pastille ou une icône ; sinon un mot : virgule, « sur », « dans », deux-points, parenthèses. Jamais de point médian : Florian le tient pour un marqueur d’IA (signe A74 du référentiel de l’apparence) |
 | Tiret cadratin entre le nom d'un élément de liste et sa définition | deux-points : `**Pilier X : nom**` |
 | Placeholder « valeur absente » (`'—'` seul, ex. `formatCost`) | **exception autorisée** : c'est un glyphe typographique, pas de la rédaction |
 
@@ -73,6 +73,31 @@ près de 90 phrases dans le dialecte des agents (§ 5 ter). D'où ces règles pr
 - **Les e-mails aussi.** Les modèles de `web/emails/` vivent hors de `src/`, donc hors du régime
   par défaut de `check:slop` : `npm run check:slop -- --libre <fichier>` les lit, comme tout plan,
   brouillon ou réponse de forum, avant tout envoi.
+
+### Les signes d’IA propres à Murmur
+
+Les signes d’IA de tout texte français sont dans `redaction-francaise` § 5 quinquies, et leur
+référentiel sourcé dans `redaction-francaise/references/signes-ia-ecriture.md` (E1 à E89). Ce
+référentiel se relit avant de livrer une page de la vitrine. L’audit du site du 6 décembre 2026
+(fichiers du projet, `audit-ia-site/rapport.md`) y a mesuré des tics que Murmur ajoute, chacun
+répété assez pour former un moule. Un seul passe ; la série se voit.
+
+| Tic | Mesuré | À la place |
+|---|---|---|
+| Le titre en deux temps, « X, Y. », avec une chute (E84, E37) : « Votre atelier en ligne, vos réserves sous contrôle. » | 6 titres sur 7 de l’accueil | une phrase qui dit ce qu’on obtient, avec un chiffre ou un objet : « Murmur retire de la liste ce que vous avez déjà » |
+| « sans » suivi d’une promesse : « sans vous tromper », « sans surplus ni allers-retours » | 45 fois sur les 16 pages de la vitrine | dire ce qui est calculé, et avec quelle marge |
+| « exact » : « la liste exacte », « le coût exact » | 250 fois sur le site, 6 sur la vitrine | la précision réelle, dite dans la phrase : « arrondie aux pots et aux sacs du magasin, marge de chute comprise » |
+| « le bon X » : « dans le bon ordre », « les bons réflexes au bon moment » | 14 fois sur la vitrine | le critère : « chaque étape arrive quand la précédente est sèche » |
+| « compagnon » pour dire ce que fait Murmur : « Votre compagnon de chantier » | 5 fois, plus le pied de chaque page | le verbe : « Murmur calcule les quantités, fait la liste des achats et affiche les étapes » |
+| Le sur-titre en capitales au-dessus d’un bloc : « SUR MESURE », « MÉTHODE », « COPILOTE » (A13) | 106 emplois de la classe | rien ; seule la catégorie d’un article (« Technique ») reste, de préférence en minuscules |
+| Plusieurs libellés pour un même bouton : « Créer un compte gratuit », « Créer mon compte », « Créer mon compte gratuit » (A31) | 7 boutons pour 2 destinations sur l’accueil | un libellé par destination, le même partout |
+
+« Compagnon de travaux » reste la signature (voir « Vocabulaire » plus haut) tant que Florian ne l’a pas revue : il
+ne se décline ni en titre ni en accroche. `check:slop` ne cherche pas encore ces tics dans les
+titres : ils se relisent à l’œil.
+
+La « voix Murmur » en douze règles du même rapport (§ 5) est une proposition en attente de
+Florian, pas une règle.
 
 ### Quotas du site et leur contrôle
 

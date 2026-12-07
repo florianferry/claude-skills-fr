@@ -63,9 +63,22 @@ Une erreur ne s’excuse pas (« Oups », « Désolé »), ne blâme pas, ne mon
 - **Montant.** Un seul montant par chose : chaque chantier a le sien, le projet a le sien. Deux montants voisins pour la même chose, qui diffèrent, demandent d’en retirer un, pas d’ajouter une phrase qui explique l’écart. Un montant ne s’arrondit pas d’un écran à l’autre.
 - **Texte existant.** Sur une tâche de mise en page, les textes et les données fournis ne se réécrivent pas : on signale à part ce qu’on changerait. Un texte venu du catalogue garde son vouvoiement.
 
+### Signes d’IA à l’écran
+
+Ces motifs font reconnaître un écran généré, surtout quand ils reviennent d’un écran à l’autre. Les numéros renvoient au référentiel de l’apparence, `references/signes-ia-apparence.md` de `murmur-design-system`, dans le dépôt Murmur.
+
+| Signe | À la place |
+|---|---|
+| L’état vide générique, « Rien ici pour l’instant ! » sous un dessin aimable (A78) | ce qui apparaîtra ici, puis le bouton qui le remplit, avec le mot du chantier : « Tes chantiers apparaîtront ici. » et « Estimer une salle de bains » |
+| Le message d’erreur passe-partout, « Une erreur est survenue. Veuillez réessayer. » (A79) | la formule fixe : ce qui n’a pas été fait, puis quoi faire ; la saisie reste en place |
+| Le petit message qui surgit puis s’efface, exclamatif, « Chantier enregistré avec succès ! » (A80, A81, A86) | le retour sur place : la ligne cochée, le bouton qui change d’état. S’il faut un message, le résultat sans exclamation : « Chantier enregistré. » Une erreur reste à l’écran, près de ce qui a échoué |
+| L’infobulle qui répète le libellé, bouton « Ajouter », infobulle « Ajouter » (A71) | un libellé visible ; une infobulle seulement pour une icône seule ou un terme technique, et rien d’utile caché au survol |
+| « En savoir plus » orphelin sous une carte (A88) | les mots de la destination dans le lien (« Prix d’une douche à l’italienne »), ou le titre de la carte cliquable |
+| La confirmation partout, « Es-tu sûr ? » avant un geste anodin (A82) | confirmer seulement ce qui ne se rattrape pas (voir la suppression ci-dessus) ; ailleurs, agir et laisser annuler après coup |
+
 ## 3. Typographie
 
-Espace insécable avant `: ; ! ?` et dans les guillemets « ». Apostrophe ’. Points de suspension … en un caractère. Jamais de tiret cadratin : virgule, deux-points, ou point médian espacé ` · ` entre deux informations d’une même ligne. Nombres à la française : `2 178 €`, `3,5 m²`, `24 h`, « entre 2 et 4 heures ». Tous les accents, majuscules comprises (« À acheter », « Étape »).
+Espace insécable avant `: ; ! ?` et dans les guillemets « ». Apostrophe ’. Points de suspension … en un caractère. Jamais de tiret cadratin : virgule ou deux-points. Jamais de point médian entre deux informations d’une même ligne, Florian le tient pour un marqueur d’IA : la précision en gris à côté du nom, une pastille, une icône, ou un mot (virgule, « sur », « dans », deux-points, parenthèses). Nombres à la française : `2 178 €`, `3,5 m²`, `24 h`, « entre 2 et 4 heures ». Tous les accents, majuscules comprises (« À acheter », « Étape »).
 
 ## 4. Avant de livrer
 
@@ -76,6 +89,7 @@ Extraire les chaînes affichées, une par ligne, hors du code, puis vérifier :
 3. Les formules fixes sont employées telles quelles.
 4. Tutoiement partout, aucun « Florian », aucun mot du code.
 5. Typographie du § 3, par recherche et non à l’œil.
+6. Aucun signe du tableau « Signes d’IA à l’écran », aucun point médian.
 
 Dans une maquette ou une planche, les notes autour des écrans suivent la même règle : une ligne par écran, qui dit ce qui est où. Ni historique, ni justification, ni « Nouveau : », ni « comme convenu ».
 
