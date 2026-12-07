@@ -275,7 +275,8 @@ qu'ils emploient déjà se remplace. Un gabarit fixe la structure, jamais les ph
 Quand le même agent écrit le code d'un site et ses textes, son vocabulaire de travail passe dans
 la page publique : « l'outil rend la section » (*returns*), « la hauteur départage », « le chiffre
 qui commande tout », « c'est lui qui » à chaque paragraphe, « se fige, se décide, se comptent » en
-série, la virgule avant le « et » d'une énumération. Quotas et remèdes : `references/tics-ia.md`
+série, la virgule avant le « et » d'une énumération, la chute qui oppose
+(« Les prix, eux, sortent d’un calcul. »). Quotas et remèdes : `references/tics-ia.md`
 § 5 ter. Réflexe : ne jamais employer dans un texte public un mot utilisé dans le code ou le commit
 de la même séance sans vérifier qu'il a le même sens pour un lecteur ordinaire.
 

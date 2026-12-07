@@ -83,3 +83,14 @@ Propre aux forums : le lien vient en dernier, comme un coup de main, jamais com
 | Le kit des grandes surfaces de bricolage n'est pas la seule voie. | Entre la cuisine en kit et celle d'un cuisiniste, des fabricants vendent aussi en ligne. | ne pas réduire un marché à une seule voie (cuisinistes, IKEA) | blog, 2026-11-06 |
 | fabricant français | fabricant vendéen | le lieu précis quand on le connaît | blog, 2026-11-06 |
 | À ce prix-là, vous vous dites vite qu'une cuisine refaite soi-même tiendra dans quelques centaines d'euros. | (supprimé) | « ça ne veut rien dire » : une phrase qui prête une pensée au lecteur sans fait ni chiffre part, chaque phrase doit apprendre quelque chose | blog, 2026-11-06 |
+| Les prix et les quantités, eux, sortent d’un calcul. | (coupé) | « bien trop long », et « sortent d’un calcul » est « un tic IA » : la chute qui oppose avec « eux », et « sortir de » pour dire d’où vient un chiffre | vitrine, 2026-12-07 |
+| Murmur calcule les quantités en pots, en sacs et en boîtes, en tire la liste de courses, puis affiche les étapes de pose dans l’ordre, sur ordinateur comme dans l’app. | Murmur calcule les quantités, en tire la liste de courses, puis affiche les étapes de pose, sur ordinateur comme dans l’app. | « la phrase est trop longue » : il retire les précisions qui n’aident pas à comprendre | vitrine, 2026-12-07 |
+| Murmur met les chantiers de la pièce dans l’ordre où ils se font. | Murmur vous dit par quel chantier commencer, et lequel vient ensuite. | « assez peu français » : « mettre dans l’ordre où ils se font » ne se dit pas, on dit par quoi commencer | vitrine, 2026-12-07 |
+
+## Il garde sa phrase quand elle dit des choses concrètes
+
+Un audit ou une règle ne suffit pas à réécrire une phrase qu’il a choisie. La proposer, puis s’incliner.
+
+| Sa phrase | Réécriture refusée | Ce qu’il a dit | Où |
+|---|---|---|---|
+| Le bon geste au bon moment : chaque étape découpée avec les temps de séchage, les pièges à éviter et les règles de l’art. | Les étapes dans l’ordre, avec le temps d’attente entre deux quand il y en a un (séchage, prise, repos). Vous cochez chaque étape une fois faite. | « Non je préfère ma version et de loin » | vitrine, 2026-12-07 |
