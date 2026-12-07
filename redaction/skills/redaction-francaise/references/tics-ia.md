@@ -170,6 +170,7 @@ sens courant, et c'est le lecteur non développeur qui les trouve étranges. Mes
 | La chose qui juge | « la hauteur départage la douche et le receveur », « le chiffre qui commande tout », « la logique qui gouverne », « cette page dit lequel est lequel » | 1 | Un sujet humain et un verbe d'action : « selon la hauteur disponible, vous aurez une douche ou un receveur » |
 | Mise en relief répétée | « c'est lui qui », « c'est elle qui », « c'est là que », « voilà pourquoi » | 1 | Le sujet directement : « elle engage le fabricant » |
 | Tournures pronominales en série | « ce qui se fige », « se décide », « se comptent », « se cotent », sept dans un même article | 3 | L'impératif ou un sujet nommé : « cotez les évacuations », « arrêtez l'épaisseur du sol » |
+| La chute qui oppose, avec « eux » ou « lui », et « sortir de » pour dire d'où vient un chiffre | « C’est une IA, elle peut se tromper. Les prix et les quantités, eux, sortent d’un calcul. », « le total, lui, sort des formules » | 0 | Couper la phrase : la précédente suffit. S'il faut vraiment le dire, une phrase droite ailleurs : « Murmur calcule les prix et les quantités. » |
 | Virgule avant « et » en fin d'énumération | « le budget, les achats, l'ordre des travaux, et quoi faire » | 0 | Pas de virgule avant le dernier élément d'une liste. Elle reste avant un « et » qui ouvre une nouvelle proposition |
 
 Deux réflexes pour l'agent qui rédige : relire chaque phrase dont le sujet est une chose et le

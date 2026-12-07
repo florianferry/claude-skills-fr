@@ -92,8 +92,9 @@ répété assez pour former un moule. Un seul passe ; la série se voit.
 | Le sur-titre en capitales au-dessus d’un bloc : « SUR MESURE », « MÉTHODE », « COPILOTE » (A13) | 106 emplois de la classe | rien ; seule la catégorie d’un article (« Technique ») reste, de préférence en minuscules |
 | Plusieurs libellés pour un même bouton : « Créer un compte gratuit », « Créer mon compte », « Créer mon compte gratuit » (A31) | 7 boutons pour 2 destinations sur l’accueil | un libellé par destination, le même partout |
 
-« Compagnon de travaux » reste la signature (voir « Vocabulaire » plus haut) tant que Florian ne l’a pas revue : il
-ne se décline ni en titre ni en accroche. `check:slop` ne cherche pas encore ces tics dans les
+« Compagnon de travaux » reste la signature, au pied de page seulement (décision de Florian du
+2026-12-07) : il ne se décline ni en titre ni en accroche. L’assistant s’appelle « l’assistant Murmur »,
+jamais « copilote », « expert » ni « l’assistant de l’app ». `check:slop` ne cherche pas encore ces tics dans les
 titres : ils se relisent à l’œil.
 
 La « voix Murmur » en douze règles du même rapport (§ 5) est une proposition en attente de
@@ -282,7 +283,7 @@ forums.
 |---|---|---|
 | Réponses de forum | « je » de Florian, vouvoiement (tutoiement sur r/bricolage), « Bonjour, » puis signature « Florian » | parlé : sa voix familière, « N'hésitez pas », « clairement », une exclamation ; voir `references/corrections-florian.md` |
 | Blog | vouvoiement, voix éditoriale sans « je » ni « nous », même pour un avis ; « je » seulement dans les articles signés (décision du 2026-10-30) | écrit soigné : un artisan qui explique dans un guide, pas un ami au téléphone. Phrases entières, avis nuancé (« en général », « mieux vaut »), mot courant, mise en garde en clair ; ni « c'est pas », ni « clairement », ni « du coup », ni exclamation |
-| Vitrine (`web/`, pages produit) | vouvoiement, « je » de Florian, jamais « nous » ni « notre » hors textes légaux | écrit sobre, phrases courtes, le mécanisme plutôt que la promesse |
+| Vitrine (`web/`, pages produit) | vouvoiement ; c’est Murmur qui parle, à la troisième personne (« Murmur calcule », « Écrire à Murmur »), sans « je » de Florian ni « écrivez-moi », et sans « nous » ni « notre » hors textes légaux ; Florian n’est nommé que là où il se présente, « Qui fait Murmur » (décision du 2026-12-07) | écrit sobre, deux phrases courtes au plus par accroche, le mécanisme plutôt que la promesse |
 | Articles signés, pages d'auteur, légende de formulaire bêta | « je » de Florian, avec ses propres mots quand ils existent déjà dans `home-copy.ts` | écrit personnel, proche de sa voix sans ses familiarités |
 | App : boutons, libellés, titres d'écran, messages d'erreur | tutoiement | interface : bref, verbe d'action, mot courant, aucune nuance ni phrase narrative ; un libellé n'est pas une phrase en notes |
 | Espace connecté Mes chantiers (tableau de bord du site) | tutoiement | interface, comme l'app ; les textes d'aide (état vide, explication d'un total) en phrases entières courtes |
