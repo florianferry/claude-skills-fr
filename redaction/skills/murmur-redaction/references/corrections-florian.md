@@ -100,6 +100,7 @@ Un audit ou une règle ne suffit pas à réécrire une phrase qu’il a choisie.
 | Phrase d’agent | Ce qu’il a dit | Correction | Où |
 |---|---|---|---|
 | Chacun de ces postes peut se chiffrer avant le premier achat, à condition de lui donner sa ligne. | « Ça ne veut rien dire en français !! » Tic de mauvaise traduction de l’anglais (*give it its own line*). | Chacun de ces postes peut se chiffrer avant le premier achat, à condition de l’inscrire au budget. | blog, 2026-12-08 |
+| Vos travaux, rangés dans l’ordre | « “Rangés” ne convient pas, encore une mauvaise traduction. » | L’ordre de vos travaux | encarts du blog, 8 décembre 2026 |
 | … ou trois artisans vous rappellent alors que vous vouliez poser vous-même. | « Encore une mauvaise traduction : en français, pour de la rénovation, tout ne se “pose” pas. On fait des travaux nous-mêmes. » | … alors que vous vouliez faire les travaux vous-même. | blog, 2026-12-08 |
 
 ## La phrase que l’on doit deviner
@@ -127,4 +128,3 @@ La règle qu’il en tire : la skill doit empêcher ces phrases. Voir `redaction
 
 Règle : dire ce que fait Murmur avec le verbe exact (affiche, calcule, enregistre, retient).
 Détail dans `redaction-francaise`, `references/tics-ia.md` § 5 ter.
-

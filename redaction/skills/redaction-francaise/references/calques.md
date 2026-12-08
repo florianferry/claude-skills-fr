@@ -69,6 +69,7 @@ le terme que l'audience emploie réellement (§ 2).
 | « N'hésitez pas à » | *Don't hesitate to* | l'impératif nu |
 | « donner sa ligne » à un poste, « lui donner sa place », « donner à chaque chose son X » | *give it its own line* | le verbe exact : « l’inscrire au budget », « le compter à part » (Florian, 2026-12-08 : « ça ne veut rien dire en français ») |
 | un verbe de métier employé sans son objet : « poser vous-même », « installer soi-même » | *install it yourself* | l’objet, ou le verbe général : « poser le carrelage vous-même », « faire les travaux vous-même » |
+| « ranger » pour mettre dans un ordre ou classer des choses qui ne se rangent pas : « vos travaux, rangés dans l’ordre », « Murmur range les travaux » | *sorted*, *arranged* | on range des outils ou une pièce ; pour un ordre : « l’ordre de vos travaux », « Murmur donne l’ordre des travaux », « classés par famille » |
 | « Tout ce que vous devez savoir sur » | *Everything you need to know* | le sujet nommé |
 | « En d'autres mots » | *In other words* | « autrement dit » |
 | « Être sur la même page » | *To be on the same page* | « être d'accord » |
