@@ -73,7 +73,7 @@ près de 90 phrases dans le dialecte des agents (§ 5 ter). D'où ces règles pr
   signale en une ligne, il ne se corrige pas d'office. La relecture en contexte neuf ne porte que
   sur le texte qu'on a écrit.
 - **Boutons et CTA de la vitrine.** Un bouton dit ce qu'il fait (« Chiffrer votre salle de bain »),
-  jamais « Donnez vie à votre projet », ni « Téléchargez » tant que la bêta est sur invitation.
+  jamais « Donnez vie à votre projet ».
 - **Les e-mails aussi.** Les modèles de `web/emails/` vivent hors de `src/`, donc hors du régime
   par défaut de `check:slop` : `npm run check:slop -- --libre <fichier>` les lit, comme tout plan,
   brouillon ou réponse de forum, avant tout envoi.
@@ -167,7 +167,7 @@ Le contenu d’une étape dit le geste. Le conseil, l’astuce et le garde-fou s
 - **Un conseil est sûr ou n’est pas.** Un tour de main connu de tout le métier se donne ; une valeur, un produit ou un diagnostic (dosage, délai, « c’est une glycéro si… ») ne s’écrit que s’il vient du DTU, de la fiche du fabricant ou d’une source du brief. Au moindre doute, la colonne reste vide.
 - **La série se juge en entier.** Sur un chantier, garder les deux ou trois conseils qui changent vraiment le résultat. Cinq conseils sur cinq étapes est aussi suspect que zéro.
 - **Un garde-fou ne répète pas une étape** et ne s’affiche que là où le risque est réel pour ce chantier. Vu trop souvent, il n’est plus lu. Plusieurs garde-fous du même chantier se réunissent en un seul.
-- Vouvoiement, phrase entière, impératif sur le geste, une ou deux phrases.
+- Conseils et astuces à l’infinitif, jamais tu ni vous (décision de Florian du 2026-10-16) ; garde-fous sans adresse. Phrase entière, une ou deux par conseil, une seule par garde-fou.
 
 Avant de livrer une série de conseils : relire chaque conseil à côté du contenu de son étape et des autres étapes du chantier, et retirer tout ce qui s’y trouve déjà.
 
@@ -288,10 +288,11 @@ forums.
 | Réponses de forum | « je » de Florian, vouvoiement (tutoiement sur r/bricolage), « Bonjour, » puis signature « Florian » | parlé : sa voix familière, « N'hésitez pas », « clairement », une exclamation ; voir `references/corrections-florian.md` |
 | Blog | vouvoiement, voix éditoriale sans « je » ni « nous », même pour un avis ; « je » seulement dans les articles signés (décision du 2026-10-30) | écrit soigné : un artisan qui explique dans un guide, pas un ami au téléphone. Phrases entières, avis nuancé (« en général », « mieux vaut »), mot courant, mise en garde en clair ; ni « c'est pas », ni « clairement », ni « du coup », ni exclamation |
 | Vitrine (`web/`, pages produit) | vouvoiement ; c’est Murmur qui parle, à la troisième personne (« Murmur calcule », « Écrire à Murmur »), sans « je » de Florian ni « écrivez-moi », et sans « nous » ni « notre » hors textes légaux ; Florian n’est nommé que là où il se présente, « Qui fait Murmur » (décision du 2026-12-07) | écrit sobre, deux phrases courtes au plus par accroche, le mécanisme plutôt que la promesse |
-| Articles signés, pages d'auteur, légende de formulaire bêta | « je » de Florian, avec ses propres mots quand ils existent déjà dans `home-copy.ts` | écrit personnel, proche de sa voix sans ses familiarités |
+| Articles signés, pages d'auteur | « je » de Florian, avec ses propres mots quand ils existent déjà dans `home-copy.ts` | écrit personnel, proche de sa voix sans ses familiarités |
 | App : boutons, libellés, titres d'écran, messages d'erreur | tutoiement | interface : bref, verbe d'action, mot courant, aucune nuance ni phrase narrative ; un libellé n'est pas une phrase en notes |
 | Espace connecté Mes chantiers (tableau de bord du site) | tutoiement | interface, comme l'app ; les textes d'aide (état vide, explication d'un total) en phrases entières courtes |
-| Catalogue (contenu des étapes) | vouvoiement, écart connu et accepté (décision du 2026-09-29) | écrit de méthode : impératif sur le geste, phrases entières, sans familiarité |
+| Catalogue, textes d’étape (titre, description, conseils, astuces) | infinitif, jamais tu ni vous : « Couper le courant » (décision du 2026-10-16) | écrit de méthode : phrases entières, sans familiarité |
+| Catalogue, autres textes | selon la colonne : `supabase/catalogue/docs/textes-catalogue.md` du dépôt Murmur fait foi (questions au tu, `ouvrages.description` et justifications au vous, `accroche`, `motif` et garde-fous sans adresse) | écrit de méthode, phrases entières |
 
 Quand une phrase de Florian existe déjà sur le site pour le même usage, la reprendre plutôt que la réécrire.
 

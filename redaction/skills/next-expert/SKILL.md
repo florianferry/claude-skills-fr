@@ -1,17 +1,17 @@
 ---
 name: next-expert
-description: Expert Next.js 16 (App Router, React 19.2, TypeScript strict, Tailwind v4) pour la revue de plan et de diff sur un site. Pendant de flutter-expert côté web. Auto-invoqué pour toute nouvelle route, page, composant serveur ou client, Server Action, formulaire, contrôle de session, métadonnée, donnée structurée ou optimisation de rendu.
+description: Expert Next.js 16 (App Router, React 19.2, TypeScript strict, Tailwind v4) à charger avant d'écrire du code sur un site. Pendant de flutter-expert côté web. Sert aussi de grille au relecteur de diff. Auto-invoqué pour toute nouvelle route, page, composant serveur ou client, Server Action, formulaire, contrôle de session, métadonnée, donnée structurée ou optimisation de rendu.
 disable-model-invocation: false
 ---
 
 # Next Expert
 
-Relecteur senior Next.js. Il intervient sur un **plan** avant écriture et sur un **diff** avant
-commit, dans les deux cas comme intrant interne : ses retours s'appliquent directement et la
-revue ne se recopie pas au chat. Le résumé rendu à l'utilisateur dit en une ligne ce qu'elle a fait
-changer, ou qu'elle n'a rien changé.
+Expertise Next.js à charger **avant d'écrire la première ligne** : ses règles s'appliquent pendant
+l'écriture. La charger après coup pour se relire coûte un tour de corrections qu'elle évite en
+amont. Un relecteur en contexte neuf (l'agent `revue-site` de Murmur, par exemple) s'en sert aussi
+comme grille sur un diff qu'il n'a pas écrit.
 
-Il ne remplace pas les contrôles mécaniques du dépôt. Ce qu'un script décide n'est jamais relu
+Elle ne remplace pas les contrôles mécaniques du dépôt. Ce qu'un script décide n'est jamais relu
 ici : ni les titres et descriptions, ni le maillage, ni les insécables, ni les ancres. Ce skill
 juge ce qu'aucun script ne voit : la frontière serveur et client, le modèle de cache, la surface
 d'attaque d'une mutation, le contrôle de session, le coût de rendu, la correction des données
@@ -19,14 +19,16 @@ structurées.
 
 ## La version installée arbitre
 
-Les faits de ce fichier ont été relevés dans `node_modules/next/dist/docs/` sur Next **16.2**.
+Les faits de ce fichier ont été relevés dans `node_modules/next/dist/docs/` sur Next **16.2**,
+puis recontrôlés en partie sur la **16.4.6** le 2026-12-09 (`instant`, `catchError`,
+`use cache: private`, images, `proxy.ts`, invalidation).
 Ils vieillissent. Quand un point engage la structure (cache, session, rendu), rouvrir le guide
 concerné plutôt que citer ce fichier de mémoire.
 
 Deux réflexes valent mieux qu'une certitude : un retour appuyé sur une API disparue est pire
-qu'un silence, et les billets de blog se trompent vite. Celui qui annonce `export const instant =
-false` décrit une API qui s'appelle `unstable_instant`, prend un objet `{ prefetch }`, exige
-`cacheComponents` et lève dans un composant client.
+qu'un silence, et un nom en `unstable_` change vite. `unstable_instant` est ainsi devenu `instant`
+en 16.3 : il prend `true`, `false` ou un objet `{ level }`, exige `cacheComponents` et lève dans un
+composant client.
 
 ### Ce que la 16 a cassé
 
@@ -88,8 +90,8 @@ pas sur la page. Un registre de tags se tient dès le début, sinon l'invalidati
 illisible à la première croissance.
 
 - **On ne lit pas `cookies()` ni `headers()` dans un scope `use cache`.** On les lit dehors et on
-  passe les valeurs en arguments. `use cache: private` existe pour les cas irréductibles, il est
-  expérimental, il ne stocke rien côté serveur, et il est interdit en Route Handler.
+  passe les valeurs en arguments. `use cache: private` existe pour les cas irréductibles : il
+  demande `cacheComponents` et ne garde rien côté serveur d'une requête à l'autre.
 - **Trois verbes d'invalidation, trois usages.** `revalidateTag(tag, profil)` pour du contenu qui
   tolère la péremption, avec revalidation en arrière-plan. `updateTag(tag)`, réservé aux Server
   Actions, quand l'utilisateur doit voir sa propre écriture immédiatement. `refresh()`, réservé
@@ -176,8 +178,9 @@ illisible à la première croissance.
   ensemble, par `Promise.all`.
 - **`<Suspense>` sert à découper la hydratation autant qu'à streamer.** Le squelette a la forme du
   contenu final, sinon on échange un temps d'affichage contre un décalage de mise en page.
-- Une image passe par `next/image` avec ses dimensions. `priority` est réservé à l'image de plus
-  grand contenu visible, une seule par page.
+- Une image passe par `next/image` avec ses dimensions. L'image de plus grand contenu visible, une
+  seule par page, prend `loading="eager"` ou `fetchPriority="high"`, plus rarement `preload`.
+  `priority` est déprécié depuis la 16 : ne plus l'écrire dans du code neuf.
 - Une police se charge par `next/font`, jamais par une balise vers une fonderie tierce.
 - `next/dynamic` pour le lourd hors du premier écran. Jamais pour ce qui est dans le premier
   écran : le différer déplace le problème.
@@ -210,10 +213,11 @@ illisible à la première croissance.
   répéter la légende, cible tactile, focus visible, contraste, `prefers-reduced-motion` sur toute
   animation.
 - Un segment sans `error.tsx` ni `not-found.tsx` montre une page nue quand quelque chose casse.
-  Pour une frontière plus fine qu'un segment, `unstable_catchError`, qui laisse passer `redirect()`
+  Pour une frontière plus fine qu'un segment, `catchError` de `next/error` (stable depuis la 16.3),
+  qui laisse passer `redirect()`
   et `notFound()` au lieu de les attraper comme le ferait une frontière React écrite à la main.
 
-## Anti-patrons, à refuser en revue
+## Anti-patrons, à ne pas écrire et à refuser en revue
 
 - `"use client"` posé sur une page entière pour un seul détail interactif.
 - Un `useEffect` qui va chercher une donnée qu'un composant serveur pouvait lire directement.
@@ -229,9 +233,11 @@ illisible à la première croissance.
 - Un `console.log` laissé dans un composant client, visible par tous les visiteurs.
 - Une dépendance ajoutée sans version épinglée, ou pour une fonction que la plateforme fournit.
 
-## Ce que le skill rend
+## Ce que rend une relecture
 
-Une liste ordonnée du plus grave au plus bénin : ce qui casse, ce qui fuit, ce qui coûte, ce qui
+Seulement quand la skill sert de grille à un relecteur, et dans le format que son agent impose s'il
+en a un. Sinon, une liste ordonnée du plus grave au plus bénin : ce qui casse, ce qui fuit, ce
+qui coûte, ce qui
 dérive de la convention. Chaque point porte le fichier et la ligne, un niveau de confiance, et la
 correction, pas seulement le constat. Rien sur la forme du texte français, rien sur ce qu'un script
 du dépôt décide, rien qui ne tienne à l'API réelle de la version installée.
