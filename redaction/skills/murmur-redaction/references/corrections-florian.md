@@ -94,3 +94,10 @@ Un audit ou une règle ne suffit pas à réécrire une phrase qu’il a choisie.
 | Sa phrase | Réécriture refusée | Ce qu’il a dit | Où |
 |---|---|---|---|
 | Le bon geste au bon moment : chaque étape découpée avec les temps de séchage, les pièges à éviter et les règles de l’art. | Les étapes dans l’ordre, avec le temps d’attente entre deux quand il y en a un (séchage, prise, repos). Vous cochez chaque étape une fois faite. | « Non je préfère ma version et de loin » | vitrine, 2026-12-07 |
+
+## Le calque qui « ne veut rien dire en français »
+
+| Phrase d’agent | Ce qu’il a dit | Correction | Où |
+|---|---|---|---|
+| Chacun de ces postes peut se chiffrer avant le premier achat, à condition de lui donner sa ligne. | « Ça ne veut rien dire en français !! » Tic de mauvaise traduction de l’anglais (*give it its own line*). | Chacun de ces postes peut se chiffrer avant le premier achat, à condition de l’inscrire au budget. | blog, 2026-12-08 |
+| … ou trois artisans vous rappellent alors que vous vouliez poser vous-même. | « Encore une mauvaise traduction : en français, pour de la rénovation, tout ne se “pose” pas. On fait des travaux nous-mêmes. » | … alors que vous vouliez faire les travaux vous-même. | blog, 2026-12-08 |

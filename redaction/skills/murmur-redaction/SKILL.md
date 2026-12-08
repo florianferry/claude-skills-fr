@@ -50,6 +50,10 @@ près de 90 phrases dans le dialecte des agents (§ 5 ter). D'où ces règles pr
   parle en son nom ou à sa place (forum, article, e-mail, vitrine), lire
   `references/corrections-florian.md` : ses retouches réelles, avant et après. Elles priment sur
   les règles générales quand les deux divergent, sauf faute d'orthographe ou de typographie.
+- **« Poser » ne s’emploie pas seul.** On pose un carrelage, une fenêtre, une plaque : le verbe veut
+  son objet. « Vous vouliez poser vous-même », « en posant vous-même », « ce que vous posez et ce
+  que vous confiez » sont des calques (*do it yourself*, *install it yourself*) : en rénovation, tout
+  ne se pose pas. Écrire « faire les travaux vous-même », « faire soi-même » (Florian, 2026-12-08).
 - **Vocabulaire.** « chantier » au singulier, « travaux » au pluriel, jamais « un travail » ni
   « chaque travail » ; `ouvrage` reste dans le code et la base. « Compagnon de travaux » est la
   signature de la marque (décision du 24 septembre 2026).
