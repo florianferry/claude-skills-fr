@@ -28,6 +28,7 @@ professionnel, pas un rendu « traduit » ni « généré ».
 | Écrire | ce fichier en entier, avant la première phrase |
 | Relire, réécrire, auditer | ce fichier, puis `references/calques.md`, `references/tics-ia.md` et `references/signes-ia-ecriture.md` pendant les passes du § 6 bis |
 | Savoir si un texte « sonne IA », et pourquoi | § 5 quinquies, puis `references/signes-ia-ecriture.md` (89 signes sourcés, faux amis, limites) |
+| Vérifier qu’une phrase se comprend à la première lecture | § 1 ter, puis `references/clarte.md` (sept défauts, avant et après) |
 | Remplacer un mot lourd ou administratif | `references/mots-simples.md` |
 | Lancer les contrôles mécaniques | `scripts/controles.sh <fichier>` (§ 7), sauf si le projet a les siens |
 
@@ -139,6 +140,38 @@ Le projet précise ses surfaces et leur registre ; sa table prime sur celle-ci.
 
 Test : lire la phrase à voix haute comme si on l'expliquait au téléphone. Si personne ne parle
 ainsi, la réécrire avec les mots de la conversation, sans perdre le fait.
+
+## 1 ter. La phrase claire, à la première lecture
+
+Une phrase peut être juste, sans tic ni faute, et rester incompréhensible pour qui n'a pas le
+sujet en tête. C'est le défaut le plus fréquent d'un texte d'agent, devant les calques : sur 81
+articles relus en décembre 2026, plus d'un tiers des 700 corrections portaient sur une phrase
+obscure. L'auteur ne le voit pas, parce qu'il sait ce qu'il voulait dire. Exemples et corrections :
+`references/clarte.md`.
+
+Le test : **quelqu'un qui n'a ni le texte d'avant ni le sujet en tête comprend-il la phrase à la
+première lecture ?** S'il doit deviner, elle se réécrit. Sept questions, par fréquence :
+
+1. **De quoi parle-t-on ?** Un démonstratif (« ce point », « cet écart », « cette contrainte ») a
+   son antécédent dans la phrase d'avant, sinon on nomme la chose. Une comparaison nomme ses deux
+   termes (« l'écart » entre quoi et quoi). Un verbe imagé (« bouger », « courir », « tenir »,
+   « tomber ») se remplace par le verbe exact.
+2. **Le mot est-il celui du lecteur, et le mot précis ?** Le terme de fiche, de devis ou de
+   juriste s'explique une fois ou se remplace. Un mot vague (« garantie », « protection ») dit de
+   qui et de quoi.
+3. **Est-ce du français ?** Un verbe employé sans son objet (« poser vous-même »), une image
+   traduite (« donner sa ligne », « points ouverts »), un pronominal forgé (« se remarche ») : § 2 bis.
+4. **Une seule idée ?** Au-delà de 25 mots ou de deux incises, couper. La source va en fin de
+   phrase. Pas de notes après un deux-points.
+5. **Chaque mot apprend-il quelque chose ?** La phrase d'annonce, la précision qui redit la
+   phrase d'avant et le pronom d'insistance (« eux », « elle ») partent.
+6. **Le connecteur relie-t-il vraiment ?** Dire à voix haute le lien que « mais », « pourtant »,
+   « donc », « aussi », « et » ou le deux-points annonce. S'il n'existe pas, le mot part ou change.
+7. **Les accords et les pronoms tiennent-ils ?** Genre du pronom, verbe pronominal, complément
+   manquant.
+
+Ces questions valent pour tout ce qui est montré au lecteur, y compris une phrase d'origine gardée
+à côté d'une phrase corrigée.
 
 ## 2. Penser en français, pas traduire l'anglais
 
@@ -394,10 +427,16 @@ et, s'il existe, le relevé des corrections de l'auteur).
    Quel avis est donné sans la nuance qu'un professionnel y mettrait, ou comme un ordre ? Quel mot
    sort d'une fiche technique ou d'un emballage ? Quelle source nommée n'a rien à faire dans la
    phrase ? Puis : quelle phrase sonne encore générée, et pourquoi ?
+3 bis. **Clarté, phrase par phrase (§ 1 ter).** Les sept questions, en se mettant à la place de
+   quelqu'un qui n'a pas lu le reste. Chaque démonstratif, chaque connecteur et chaque verbe imagé
+   se justifie ou se réécrit.
 4. **Calques (§ 2 bis).** Rétro-traduction phrase par phrase, puis trois réflexes : la
    préposition, l'ordre des mots, le mot anglais resté. Avec `references/calques.md` ouvert.
 5. **Contre-relecture de la réécriture (§ 5 quater).** Comparer à la version d'avant : aucun fait
    perdu ni ajouté, aucune phrase compressée, les connecteurs utiles gardés, un seul terme par chose.
+   Puis relire les trois phrases qui suivent chaque correction : un nom changé laisse un pronom,
+   un connecteur ou un renvoi orphelin, et une précision ajoutée pour éclaircir est un fait neuf
+   à vérifier (`references/clarte.md`, « Après une réécriture »).
 6. **Mécanique en dernier.** Les contrôles du § 7, ou ceux du projet : ce qu'ils décident ne se
    relit pas à l'œil.
 
