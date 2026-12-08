@@ -306,5 +306,5 @@ Test de substitution de `redaction-francaise` §1 : remplacer « Murmur » par u
 
 ### Compte rendu de relecture
 
-En livrant, lister les phrases réécrites pendant la relecture, groupées par type (idiome, jargon, calque, formule d'affiche, fait incohérent). Une relecture qui ne trouve rien sur plus de vingt chaînes est suspecte : la refaire.
+En livrant, lister les phrases réécrites pendant la relecture, groupées par type (idiome, jargon, calque, formule d'affiche, fait incohérent). Une relecture peut ne rien trouver : le dire, en nommant les questions passées et le nombre de chaînes relues, sans changer une phrase juste pour remplir le compte rendu.
 
