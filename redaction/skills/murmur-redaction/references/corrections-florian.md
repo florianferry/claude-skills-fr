@@ -100,4 +100,31 @@ Un audit ou une règle ne suffit pas à réécrire une phrase qu’il a choisie.
 | Phrase d’agent | Ce qu’il a dit | Correction | Où |
 |---|---|---|---|
 | Chacun de ces postes peut se chiffrer avant le premier achat, à condition de lui donner sa ligne. | « Ça ne veut rien dire en français !! » Tic de mauvaise traduction de l’anglais (*give it its own line*). | Chacun de ces postes peut se chiffrer avant le premier achat, à condition de l’inscrire au budget. | blog, 2026-12-08 |
+| Vos travaux, rangés dans l’ordre | « “Rangés” ne convient pas, encore une mauvaise traduction. » | L’ordre de vos travaux | encarts du blog, 8 décembre 2026 |
 | … ou trois artisans vous rappellent alors que vous vouliez poser vous-même. | « Encore une mauvaise traduction : en français, pour de la rénovation, tout ne se “pose” pas. On fait des travaux nous-mêmes. » | … alors que vous vouliez faire les travaux vous-même. | blog, 2026-12-08 |
+
+## La phrase que l’on doit deviner
+
+Le 8 décembre 2026, sur les articles du blog : « pour chaque article, un gros problème à la
+relecture : de clarté, de précisions, de mauvaises traductions », « et pas uniquement dans les
+intros, partout ». Il lit tout ce qui est montré, phrases d’origine comprises.
+
+| Phrase | Ce qu’il a dit | Correction |
+|---|---|---|
+| … et la garantie commence parfois à courir avant la pose. | « Ça veut dire quoi ? » | … et la garantie d’un appareil démarre à la livraison, même s’il attend des mois dans son carton. |
+| (une fin de paragraphe en « mais ») | « Pas trop de transition logique. Le “mais” ne connecte rien en réalité. » | le connecteur retiré, deux phrases |
+| Puis vient Murmur… | « Gros manque de clarté !! Posé là comme ça, phrases alambiquées. » | dire ce que fait Murmur, en une phrase courte |
+| les ménages qui en ont une ; 3 % en partage avec un professionnel | « Ça veut dire quoi ? Mauvaise formulation. » | nommer la chose et dire qui fait quoi |
+| (le total mélangé ; les tableaux de 1988) | « Obscur et aucune idée de ce que ça veut dire », « absolument pas clair » | réécrit avec le nom de la chose |
+
+La règle qu’il en tire : la skill doit empêcher ces phrases. Voir `redaction-francaise` § 1 ter et
+`references/clarte.md`.
+
+## « Garder » à tout faire
+
+| Phrase d’agent | Ce qu’il a dit | Correction | Où |
+|---|---|---|---|
+| Murmur garde l’ordre des étapes, les quantités et ce qu’il reste à acheter. | « “Garde” l’ordre des étapes ? Globalement tu écris “garde” bien trop souvent, je pense que c’est encore un tic IA à corriger dans la skill. » | Murmur affiche les étapes dans l’ordre, les quantités et ce qu’il reste à acheter. | encarts du blog, 8 décembre 2026 |
+
+Règle : dire ce que fait Murmur avec le verbe exact (affiche, calcule, enregistre, retient).
+Détail dans `redaction-francaise`, `references/tics-ia.md` § 5 ter.
