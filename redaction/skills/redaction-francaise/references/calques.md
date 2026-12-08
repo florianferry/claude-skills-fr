@@ -68,6 +68,7 @@ le terme que l'audience emploie réellement (§ 2).
 | « À la fin de la journée » (figuré) | *At the end of the day* | « au bout du compte » |
 | « N'hésitez pas à » | *Don't hesitate to* | l'impératif nu |
 | « donner sa ligne » à un poste, « lui donner sa place », « donner à chaque chose son X » | *give it its own line* | le verbe exact : « l’inscrire au budget », « le compter à part » (Florian, 2026-12-08 : « ça ne veut rien dire en français ») |
+| un verbe de métier employé sans son objet : « poser vous-même », « installer soi-même » | *install it yourself* | l’objet, ou le verbe général : « poser le carrelage vous-même », « faire les travaux vous-même » |
 | « Tout ce que vous devez savoir sur » | *Everything you need to know* | le sujet nommé |
 | « En d'autres mots » | *In other words* | « autrement dit » |
 | « Être sur la même page » | *To be on the same page* | « être d'accord » |
