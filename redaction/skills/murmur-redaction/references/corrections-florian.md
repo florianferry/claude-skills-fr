@@ -118,3 +118,13 @@ intros, partout ». Il lit tout ce qui est montré, phrases d’origine comprise
 
 La règle qu’il en tire : la skill doit empêcher ces phrases. Voir `redaction-francaise` § 1 ter et
 `references/clarte.md`.
+
+## « Garder » à tout faire
+
+| Phrase d’agent | Ce qu’il a dit | Correction | Où |
+|---|---|---|---|
+| Murmur garde l’ordre des étapes, les quantités et ce qu’il reste à acheter. | « “Garde” l’ordre des étapes ? Globalement tu écris “garde” bien trop souvent, je pense que c’est encore un tic IA à corriger dans la skill. » | Murmur affiche les étapes dans l’ordre, les quantités et ce qu’il reste à acheter. | encarts du blog, 8 décembre 2026 |
+
+Règle : dire ce que fait Murmur avec le verbe exact (affiche, calcule, enregistre, retient).
+Détail dans `redaction-francaise`, `references/tics-ia.md` § 5 ter.
+
