@@ -441,8 +441,9 @@ et, s'il existe, le relevé des corrections de l'auteur).
    relit pas à l'œil.
 
 **Compte rendu.** En livrant, lister les phrases changées pendant la relecture, avant puis après,
-groupées par passe. Une relecture qui ne trouve rien sur plus de vingt phrases est suspecte : la
-refaire. Au-delà de cinq signaux répartis sur trois familles dans un même passage, réécrire le
+groupées par passe. Une relecture peut ne rien trouver : le dire, en
+nommant les passes faites et le nombre de phrases relues, sans changer une phrase juste pour
+remplir le compte rendu. Au-delà de cinq signaux répartis sur trois familles dans un même passage, réécrire le
 passage plutôt que le rapiécer.
 
 ## 7. Contrôles automatiques
