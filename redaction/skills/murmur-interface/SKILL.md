@@ -61,7 +61,7 @@ Une erreur ne s’excuse pas (« Oups », « Désolé »), ne blâme pas, ne mon
 - **Fonctions qui reposent sur une IA.** Ce sont des fonctions de Murmur : « Murmur analyse ta photo ». Le fournisseur se nomme une fois, comme un fait technique, là où le légal l’exige : « L’analyse repose sur l’IA d’Anthropic. » Jamais « ta photo est envoyée à Anthropic ».
 - **Texte d’aide.** S’il passe le § 1, une phrase entière et courte. S’il sert à un petit nombre, il va derrière un « i ».
 - **Montant.** Un seul montant par chose : chaque chantier a le sien, le projet a le sien. Deux montants voisins pour la même chose, qui diffèrent, demandent d’en retirer un, pas d’ajouter une phrase qui explique l’écart. Un montant ne s’arrondit pas d’un écran à l’autre.
-- **Texte existant.** Sur une tâche de mise en page, les textes et les données fournis ne se réécrivent pas : on signale à part ce qu’on changerait. Un texte venu du catalogue garde son vouvoiement.
+- **Texte existant.** Sur une tâche de mise en page, les textes et les données fournis ne se réécrivent pas : on signale à part ce qu’on changerait. Un texte venu du catalogue garde son registre (infinitif pour les étapes, vous pour la description d’un chantier).
 
 ### Signes d’IA à l’écran
 
