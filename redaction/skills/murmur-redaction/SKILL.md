@@ -197,7 +197,7 @@ Décidé par Florian le 2026-10-30, après deux articles publiés sans relecture
 
 **Ce qu'il rend.** La liste des phrases à reprendre, chacune avant puis après, avec la raison en quelques mots. L'auteur applique ce qui tient, relance `check:slop`, et met la liste au rapport de livraison, ou dit pourquoi il garde une phrase.
 
-**Comment c'est imposé.** Dans le dépôt Murmur, le crochet `.claude/hooks/relecture_obligatoire.py` refuse un `git commit` qui ajoute au moins trois phrases françaises à un texte public sans un tel sous-agent dans la séance ; un libellé ou deux passent, le crochet Stop les relit. Hors du dépôt (Claude Doc des forums, e-mail, post), rien ne l'impose mécaniquement : la relecture se fait avant que le texte passe « À relire », et le message à Florian dit qu'elle a eu lieu et ce qu'elle a changé. Un texte livré sans cette ligne n'est pas livré.
+**Comment c'est imposé.** Dans le dépôt Murmur, le crochet `.claude/hooks/relecture_obligatoire.py` refuse un `git commit` qui ajoute au moins trois phrases françaises à un texte public sans un tel sous-agent dans la séance ; un libellé ou deux passent, le crochet Stop les relit. En cloud, la séance n’a pas de journal lisible : la consigne demande aussi au relecteur de lancer lui-même, à la fin, la commande `: relecture-faite '<chemin>'` qui nomme chaque fichier relu, et le crochet ne la compte que si elle vient d’un sous-agent. Hors du dépôt (Claude Doc des forums, e-mail, post), rien ne l'impose mécaniquement : la relecture se fait avant que le texte passe « À relire », et le message à Florian dit qu'elle a eu lieu et ce qu'elle a changé. Un texte livré sans cette ligne n'est pas livré.
 
 ## Relecture anti-slop, obligatoire avant de livrer
 
