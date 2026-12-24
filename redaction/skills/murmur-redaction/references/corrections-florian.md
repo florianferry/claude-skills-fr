@@ -128,3 +128,19 @@ La règle qu’il en tire : la skill doit empêcher ces phrases. Voir `redaction
 
 Règle : dire ce que fait Murmur avec le verbe exact (affiche, calcule, enregistre, retient).
 Détail dans `redaction-francaise`, `references/tics-ia.md` § 5 ter.
+
+## Le refus sec, le renvoi et la phrase écrite d’avance
+
+Le 24 décembre 2026, sur les réponses de l’assistant à un chantier que Murmur ne propose pas encore.
+« C’est un peu trop sec ! On est censé être ici pour l’aider, on lui dit fais toi-même ou vois avec
+quelqu’un d’autre, ça ne va pas du tout. Il faut être pédagogique et expliquer que le chantier n’est
+pas encore proposé par Murmur. »
+
+| Phrase d’agent | Ce qu’il a dit | Correction |
+|---|---|---|
+| Il est obligatoire pour la mise en service. | « Franchement, ça ne veut rien dire en français. » | dire qui fait quoi, et ce que la personne y gagne |
+| Tu peux le poser toi-même. / Vois avec un chauffagiste. | « Trop sec. » | aider d’abord (ce qui compte pour ce chantier), dire ensuite que Murmur ne le propose « pas encore », puis pourquoi c’est ce métier |
+| Demander qu’il soit ajouté | « Pas trop français. » | Demander l’ajout de ce chantier |
+
+Sa règle : là où l’IA parle, aucune phrase écrite d’avance et pas de cas par cas. On lui donne des
+faits vérifiés, des règles générales et un ton décrit ; elle compose.
