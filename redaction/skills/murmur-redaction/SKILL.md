@@ -41,7 +41,7 @@ en passes) sont dans `redaction-francaise`, et ne se recopient pas ici. Cette sk
 ce qui est propre à Murmur, et renvoie au § concerné.
 
 Le site s'écrit par séries (plus de 70 articles, 52 fiches de glossaire, 13 outils). L'audit du
-24 septembre 2026 (`docs/audits/site-ai-slop/` du monorepo) a montré que les tics d'IA classiques
+24 septembre 2026 a montré que les tics d'IA classiques
 y étaient absents, mais que les mêmes règles appliquées à l'identique d'une page à l'autre
 formaient une signature (`redaction-francaise` § 5 bis), et le relevé du 29 septembre a trouvé
 près de 90 phrases dans le dialecte des agents (§ 5 ter). D'où ces règles propres au projet :
@@ -288,7 +288,7 @@ forums.
 | Réponses de forum | « je » de Florian, vouvoiement (tutoiement sur r/bricolage), « Bonjour, » puis signature « Florian » | parlé : sa voix familière, « N'hésitez pas », « clairement », une exclamation ; voir `references/corrections-florian.md` |
 | Blog | vouvoiement, voix éditoriale sans « je » ni « nous », même pour un avis ; « je » seulement dans les articles signés (décision du 2026-10-30) | écrit soigné : un artisan qui explique dans un guide, pas un ami au téléphone. Phrases entières, avis nuancé (« en général », « mieux vaut »), mot courant, mise en garde en clair ; ni « c'est pas », ni « clairement », ni « du coup », ni exclamation |
 | Vitrine (`web/`, pages produit) | vouvoiement ; c’est Murmur qui parle, à la troisième personne (« Murmur calcule », « Écrire à Murmur »), sans « je » de Florian ni « écrivez-moi », et sans « nous » ni « notre » hors textes légaux ; Florian n’est nommé que là où il se présente, « Qui fait Murmur » (décision du 2026-12-07) | écrit sobre, deux phrases courtes au plus par accroche, le mécanisme plutôt que la promesse |
-| Articles signés, pages d'auteur | « je » de Florian, avec ses propres mots quand ils existent déjà dans `home-copy.ts` | écrit personnel, proche de sa voix sans ses familiarités |
+| Articles signés, pages d'auteur | « je » de Florian, avec ses propres mots quand ils existent déjà sur les pages `qui-sommes-nous` et `a-propos/florian-ferry` du site | écrit personnel, proche de sa voix sans ses familiarités |
 | App : boutons, libellés, titres d'écran, messages d'erreur | tutoiement | interface : bref, verbe d'action, mot courant, aucune nuance ni phrase narrative ; un libellé n'est pas une phrase en notes |
 | Espace connecté Mes chantiers (tableau de bord du site) | tutoiement | interface, comme l'app ; les textes d'aide (état vide, explication d'un total) en phrases entières courtes |
 | Catalogue, textes d’étape (titre, description, conseils, astuces) | infinitif, jamais tu ni vous : « Couper le courant » (décision du 2026-10-16) | écrit de méthode : phrases entières, sans familiarité |
